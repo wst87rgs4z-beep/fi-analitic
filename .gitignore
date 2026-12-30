@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+fi_analytics.db
+.env
+.pytest_cache/
